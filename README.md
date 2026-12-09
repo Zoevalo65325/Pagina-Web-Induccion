@@ -1,3 +1,1 @@
-# Trabajo-Sandra
-
-[![Open in Bolt](https://bolt.new/static/open-in-bolt.svg)](https://bolt.new/~/sb1-kuwycabk)
+Pagina web para inducción. Creada con herramientas de IA, adaptadas a las necesidades de la compañía, y a los estandares de calidad del sector. Fue creada por un consultor de gestión humana con enfasis en automatización de procesos con IA.
