@@ -18,10 +18,10 @@ export const evaluaciones: EvaluacionCargo[] = [
       {
         pregunta: '¿Quién dirige la Dirección de Talento Humano en GTH S.A.S.?',
         opciones: [
-          'Nathalia Tobón',
-          'Elsy Vanessa Cardona Melo',
-          'Alexander Jose Gutierrez Palmar',
-          'Karen Vanessa Cordillo Sierra',
+          'Valeria Restrepo Gómez',
+          'Paula Andrea Mejía Torres',
+          'Felipe Sánchez Marín',
+          'Camila Ríos Hernández',
         ],
         correcta: 1,
         categoria: 'Corporativo',
@@ -106,10 +106,10 @@ export const evaluaciones: EvaluacionCargo[] = [
       {
         pregunta: '¿Quién es el Asistente de Gestión Documental en GTH S.A.S.?',
         opciones: [
-          'Angelica Maria Manso Carrillo',
-          'Kimberly Barbosa',
-          'Danna Marcela García Sepulveda',
-          'Salome Guzmán Jaramillo',
+          'Adriana López Valencia',
+          'Carolina Marín Soto',
+          'Mariana Cárdenas López',
+          'Antonia Vélez Cardona',
         ],
         correcta: 0,
         categoria: 'Corporativo',
@@ -195,10 +195,10 @@ export const evaluaciones: EvaluacionCargo[] = [
       {
         pregunta: '¿Quién ocupa el cargo de Director Financiero en GTH S.A.S.?',
         opciones: [
-          'Juan Sánchez Zapata',
-          'Alexander Jose Gutierrez Palmar',
-          'Yeison Alejandro Roas Mosquera',
-          'Luisa Maria Monsalve',
+          'Tomás Benítez Roldán',
+          'Felipe Sánchez Marín',
+          'David Quintero Morales',
+          'Alejandra León Arias',
         ],
         correcta: 1,
         categoria: 'Corporativo',
@@ -286,10 +286,10 @@ export const evaluaciones: EvaluacionCargo[] = [
         pregunta:
           '¿Quién es el Coord./Analista de Tecnología y Marketing en GTH S.A.S.?',
         opciones: [
-          'Jairo Andres Ramirez Rojas',
-          'Ericka Tatiana Villa Grajales',
-          'Maria Juliana Galviz',
-          'Jessica Lavado Bedoya',
+          'Nicolás Giraldo Pérez',
+          'Manuela Franco Ortiz',
+          'Juliana Castaño Rojas',
+          'Valentina Rojas Cano',
         ],
         correcta: 0,
         categoria: 'Corporativo',
@@ -377,10 +377,10 @@ export const evaluaciones: EvaluacionCargo[] = [
         pregunta:
           '¿Quién es la Auxiliar de Bienestar en GTH S.A.S.?',
         opciones: [
-          'Heidy Carolina Villamizar Mendez',
-          'Danna Geraldine Gutierrez Marin',
-          'Estefania Arboleda',
-          'Maria Juliana Galviz',
+          'Sara Montoya Vélez',
+          'Luciana Álvarez Peña',
+          'Natalia Pardo Gil',
+          'Juliana Castaño Rojas',
         ],
         correcta: 0,
         categoria: 'Corporativo',
@@ -455,3 +455,4 @@ export const evaluaciones: EvaluacionCargo[] = [
     ],
   },
 ];
+
